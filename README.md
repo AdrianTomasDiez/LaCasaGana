@@ -5,7 +5,7 @@
 ![El garaje, de noche](screenshots/lacasagana_1.jpg)
 
 ## Descarga (Pre-alfa v0.5)
-Descarga la versión jugable **v0.5 (pre-alfa)** para Windows desde [Releases](https://github.com/AdrianTomasDiez/LaCasaGana/releases/latest).
+Descarga la versión jugable **v0.5 (pre-alfa)** para Windows desde [Releases (v0.5.0 Pre-alfa)](https://github.com/AdrianTomasDiez/LaCasaGana/releases/tag/v0.5.0).
 
 > **Aviso de versión pre-alfa:** esta v0.5 incluye el garaje y el bucle completo de día y noche con el estilo «Barrio chungo». **Fallo conocido:** si una carrera de caracoles termina exactamente mientras la abuela está haciendo el recuento de fin de noche, el juego puede cerrarse (`SettleRace`). Ya está corregido en la rama de la versión 1, actualmente en desarrollo.
 >
